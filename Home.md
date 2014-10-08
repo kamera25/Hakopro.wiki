@@ -1,0 +1,4 @@
+卒業研究のシステムについてまとめるWiki
+
+### 資料
+[IEEE広島で発表した論文](https://www.dropbox.com/s/6gkmzl1qxy6t3v1/IEEE_SMC_Hiroshima_2014_kamera25.pdf?dl=0)

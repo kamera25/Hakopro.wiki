@@ -23,3 +23,6 @@
 * PRINT_LN - PRINTとほぼ同一。異なるのは毎要素ごとに後ろにスペースがつく。
 * PRINT_LN_VAR - PRINT_LNとほぼ同一。変数のPRINTを行う。
 * BLACKHOLE - 代入された要素を削除する。
+
+### 関連しそうなもの
+* [Quartz Composer](http://ja.wikipedia.org/wiki/Quartz_Composer) 
